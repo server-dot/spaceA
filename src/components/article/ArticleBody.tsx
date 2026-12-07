@@ -8,6 +8,7 @@ import Pm25MaskPicker from '@/components/tools/Pm25MaskPicker'
 import PetFloorCleanerPicker from '@/components/tools/PetFloorCleanerPicker'
 import BabyWipesPicker from '@/components/tools/BabyWipesPicker'
 import WirelessBraPicker from '@/components/tools/WirelessBraPicker'
+import AminoCleanserPicker from '@/components/tools/AminoCleanserPicker'
 import type { Lang } from '@/lib/i18n'
 
 interface ArticleBodyProps {
@@ -24,6 +25,7 @@ const TOOLS: Record<string, ComponentType<{ lang?: Lang }>> = {
   'pet-floor-cleaner': PetFloorCleanerPicker,
   'baby-wipes': BabyWipesPicker,
   'wireless-bra': WirelessBraPicker,
+  'amino-cleanser': AminoCleanserPicker,
 }
 
 const TOOL_MARKER = /<div data-spacea-tool="([a-z0-9-]+)"><\/div>/g
