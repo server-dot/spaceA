@@ -7,7 +7,7 @@ import type { Lang } from '@/lib/i18n'
 
 /**
  * 胺基酸洗面乳選擇器：膚質 → 怎麼用 → 最在意什麼，答完排出 8 款，前 3 名附理由。
- * 嵌在 post 1902 的 <div data-spacea-tool="amino-cleanser"></div>。目前只有中文，其他語言退回中文。
+ * 嵌在 post 1902 的 <div data-spacea-tool="amino-cleanser"></div>，譯文（1916／1917／1918）嵌同一個標記。
  */
 
 interface Strings {
@@ -25,7 +25,7 @@ interface Strings {
   foot: string
 }
 
-const S: Partial<Record<Lang, Strings>> & { zh: Strings } = {
+const S: Record<Lang, Strings> = {
   zh: {
     title: '哪一款胺基酸洗面乳適合你？',
     qSkin: '你的膚質偏哪一種？',
@@ -39,6 +39,48 @@ const S: Partial<Record<Lang, Strings>> & { zh: Strings } = {
     more: (n) => `看其他 ${n} 款`,
     makeupNote: '8 款裡只有 Frozhelen 標示洗卸合一；防水彩妝和防水防曬，用哪一款都要先另外卸。',
     foot: '洗淨成分照各家官網與成分表，價格為官網定價，官網沒標價的用 @cosme 標示價。每個人膚況不同，換新洗面乳先在下巴或耳後試用幾天。',
+  },
+  en: {
+    title: 'Which amino acid cleanser suits you?',
+    qSkin: 'What is your skin type?',
+    skins: { dry: 'Dry, reddens with the seasons', normal: 'Normal or combination', oily: 'Oily, shiny T-zone' },
+    qUse: 'How do you use it?',
+    uses: { daily: 'Just a morning and evening wash', makeup: 'Also remove light makeup' },
+    qNeed: 'What matters most?',
+    needs: { gentle: 'No tightness after washing', oil: 'Fresh, oil-free feel', care: 'More skincare ingredients', budget: 'Price' },
+    summary: <>Based on your answers, the 3 best matches are:</>,
+    top: 'Best match',
+    more: (n) => `See ${n} more`,
+    makeupNote: 'Of the 8, only Frozhelen is labeled as a 2-in-1 cleanser and makeup remover; waterproof makeup and waterproof sunscreen need a separate remover whichever you choose.',
+    foot: 'Cleansing agents follow each brand\u2019s official site and ingredient list. Prices are official list prices, or the @cosme price where the official site shows none. Skin varies, so try a new cleanser on your chin or behind your ear for a few days first.',
+  },
+  ja: {
+    title: 'あなたに合うアミノ酸洗顔料は？',
+    qSkin: '肌質はどれに近い？',
+    skins: { dry: '乾燥肌、季節の変わり目に赤みが出る', normal: '普通肌・混合肌', oily: '脂性肌、T ゾーンがテカりやすい' },
+    qUse: 'ふだんの使い方は？',
+    uses: { daily: '朝晩の洗顔だけ', makeup: '薄いメイクも一緒に落としたい' },
+    qNeed: '一番重視することは？',
+    needs: { gentle: '洗顔後つっぱらない', oil: 'さっぱり皮脂オフ', care: '美容成分が多め', budget: '価格' },
+    summary: <>回答に合わせると、一番合うのはこの 3 点です：</>,
+    top: '最適',
+    more: (n) => `ほかの ${n} 点を見る`,
+    makeupNote: '8 点のうち洗顔・メイク落とし兼用と表示しているのは Frozhelen だけです。ウォータープルーフのメイクや日焼け止めは、どれを使っても先にクレンジングが必要です。',
+    foot: '洗浄成分は各社の公式サイトと成分表、価格は公式サイトの定価（表示がないものは @cosme の表示価格）です。肌の状態は人それぞれなので、新しい洗顔料はあごや耳の後ろで数日試してから使いましょう。',
+  },
+  ko: {
+    title: '나에게 맞는 아미노산 클렌저는?',
+    qSkin: '피부 타입은 어디에 가까운가요?',
+    skins: { dry: '건성, 환절기에 붉어짐', normal: '중성·복합성', oily: '지성, T존이 잘 번들거림' },
+    qUse: '평소 어떻게 쓰나요?',
+    uses: { daily: '아침저녁 세안만', makeup: '옅은 화장도 함께 지우고 싶음' },
+    qNeed: '가장 중요한 것은?',
+    needs: { gentle: '세안 후 당기지 않음', oil: '산뜻한 유분 제거', care: '스킨케어 성분 많이', budget: '가격' },
+    summary: <>답변 기준으로 가장 잘 맞는 3종은:</>,
+    top: '가장 잘 맞음',
+    more: (n) => `나머지 ${n}종 보기`,
+    makeupNote: '8종 중 세안·클렌징 겸용으로 표시된 제품은 Frozhelen뿐입니다. 워터프루프 메이크업과 워터프루프 선크림은 어떤 제품을 쓰든 먼저 따로 지워야 합니다.',
+    foot: '세정 성분은 각 브랜드 공식 사이트와 성분표를, 가격은 공식 정가(표시가 없으면 @cosme 표시가)를 따랐습니다. 피부 상태는 사람마다 다르니 새 클렌저는 턱이나 귀 뒤에 며칠 먼저 써 보세요.',
   },
 }
 
