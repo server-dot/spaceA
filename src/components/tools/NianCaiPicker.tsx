@@ -174,7 +174,7 @@ export default function NianCaiPicker() {
   return (
     <section className="not-prose my-8 rounded-2xl border border-[#bae6fd] bg-[#f8fcff] p-5 sm:p-6" aria-labelledby="niancai-form-title">
       <h2 id="niancai-form-title" className="m-0 mb-5 text-xl font-bold text-[#0369a1]">
-        你家適合哪一組年菜？
+        哪一組年菜適合你？
       </h2>
 
       <div className="space-y-5">
